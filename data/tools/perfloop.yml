@@ -1,0 +1,42 @@
+name: Perfloop
+categories:
+  - linter
+  - fuzzer
+  - profiler
+tags:
+  - c
+  - ci
+  - cpp
+  - csharp
+  - go
+  - java
+  - javascript
+  - kotlin
+  - python
+  - rust
+  - scala
+  - security
+  - typescript
+  - zig
+license: proprietary
+types:
+  - service
+homepage: 'https://perfloop.ai'
+pricing: 'https://perfloop.ai/pricing'
+plans:
+  free: false
+  oss: true
+resources:
+  - title: Merged open-source record
+    url: https://perfloop.ai/record
+  - title: Public open-source Cases
+    url: https://perfloop.ai/t/oss/frontier
+  - title: Formal methods and fuzzing
+    url: https://perfloop.ai/formal-methods-and-fuzzing
+description: >-
+  Perfloop runs dynamic analysis, fuzzing, property-based testing, and paired
+  benchmarking on repositories to find performance regressions, concurrency
+  and correctness bugs, and (on Pro and Enterprise once enabled) security
+  flaws. Each bug fix requires a check that fails on the original code and
+  passes on the fix, and each speedup requires paired measurements, verified
+  independently before a pull request can open.
