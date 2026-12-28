@@ -265,7 +265,16 @@ Here are some of the checks this enables:
 <h2>Zig</h2>
 
 
-- [poop](https://github.com/andrewrk/poop) — Performance Optimizer Observation Platform This command line tool uses Linux's `perf_event_open` functionality to compare the performance of multiple commands with a colorful terminal user interface. It is similar to `hyperfine`.
+
+
+<details>
+<summary>Show Deprecated</summary>
+
+
+- [poop](https://github.com/andrewrk/poop) :warning: — Performance Optimizer Observation Platform This command line tool uses Linux's `perf_event_open` functionality to compare the performance of multiple commands with a colorful terminal user interface. It is similar to `hyperfine`.
+
+
+</details>
 
 
 
